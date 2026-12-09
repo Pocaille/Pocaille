@@ -16,7 +16,7 @@ On the technical side, I build procedural GLSL/FFGL visual tools, audio-reactive
 ### Selected Projects & Tools
 
 - **ShaderPusher** — Custom GLSL visual creation workflow for original 2D/3D procedural looks (art-directed with local-AI assistance). Adapts cleanly to non-standard multi-screen LED canvases, panoramic stages, and 360° fulldome projections, and compiles directly into native **FFGL plugins** for live control in **Resolume Arena**.
-- **MELESUL3.TV** — Hardware-upcycling project turning an old Android TV box (HK1 Max) into a plug-and-play kiosk player for 21 real-time OpenGL ES 2.0 shaders, videos, photos, and text overlays, complete with a QR-code phone web uploader (REST API) and HDMI / CRT composite output.
+- **[MELESUL3.TV](https://github.com/Pocaille/melesul3-tv)** — Hardware-upcycling project turning an old Android TV box (HK1 Max) into a plug-and-play kiosk player for 21 real-time OpenGL ES 2.0 shaders, videos, photos, and text overlays, complete with a QR-code phone web uploader (REST API) and HDMI / CRT composite output.
 - **[jeromelebel.com](https://jeromelebel.com)** — Bilingual (FR/EN) static portfolio built with **Vite + React + TypeScript + WebGL2**, featuring 11 custom audio-reactive shaders driven by beat grids and FFT analysis.
 
 ---
