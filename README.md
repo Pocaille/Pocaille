@@ -7,7 +7,7 @@ Montréal, QC, Canada · [jeromelebel.com](https://jeromelebel.com)
 
 ### About
 
-Based in Montréal, I work at the intersection of **live stage video**, **360° fulldome visuals** (recurring live visualist as **VJ Melesul3** at the Société des arts technologiques — SAT Satosphère), **graphic design**, **electronic music** (**DJ Pocaille** / *Rave de Nuit* on CISM 89.3 FM), and **real-time creative tools**.
+Based in Montréal, I work at the intersection of **live stage video**, **360° fulldome visuals**, **graphic design**, **electronic music** (**DJ Pocaille** / *Rave de Nuit* on CISM 89.3 FM), and **real-time creative tools**.
 
 ---
 
